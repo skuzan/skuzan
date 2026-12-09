@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="name description">
+  <title id="name">Sinan Kuzan · Fullstack-Webentwickler</title>
+  <desc id="description">Dunkelblaues Profilbanner mit drei übereinanderliegenden Ebenen und einem Code-Symbol.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101c29"/>
+      <stop offset=".58" stop-color="#102c35"/>
+      <stop offset="1" stop-color="#124344"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#9bd1c7" opacity=".22"/>
+    </pattern>
+    <linearGradient id="plate" x2="1" y2="1">
+      <stop stop-color="#205952"/>
+      <stop offset="1" stop-color="#173d45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="250" rx="14" fill="url(#background)"/>
+  <path d="M570 0h496q14 0 14 14v222q0 14-14 14H570z" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M52 48h37" stroke="#75dfb7" stroke-width="4"/>
+    <text x="101" y="53" font-size="15" font-weight="700" letter-spacing="3.3" fill="#a5d6cd">DEUTSCHLAND</text>
+    <text x="48" y="139" font-size="80" font-weight="700" letter-spacing="-3.2" fill="#f3f9f6">Sinan Kuzan</text>
+    <text x="53" y="192" font-size="34" fill="#b9e4dc">Fullstack-Webentwickler</text>
+  </g>
+  <g stroke-linejoin="round" stroke-width="2.4">
+    <path d="m846 103 137 52-137 63-137-63z" fill="#17383d" stroke="#468d82"/>
+    <path d="m846 80 137 52-137 63-137-63z" fill="#1c4245" stroke="#5bb999"/>
+    <path d="m846 53 137 52-137 63-137-63z" fill="url(#plate)" stroke="#82e6bc"/>
+    <path d="m709 105 137 63 137-63" stroke="#bcf6db" fill="none"/>
+  </g>
+  <g fill="none" stroke="#d7ffec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m828 99-21 7 15 9m40-20 21 7-15 9m-19-18-11 25"/>
+  </g>
+  <g fill="#ecc88e">
+    <circle cx="709" cy="105" r="4.5"/><circle cx="983" cy="105" r="4.5"/><circle cx="846" cy="218" r="4.5"/>
+  </g>
+</svg>
