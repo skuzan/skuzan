@@ -4,7 +4,14 @@ Fullstack-Webentwickler in Deutschland. Ich entwickle Webanwendungen mit React, 
 
 [Portfolio](https://skuzan.com/projekte) · [LinkedIn](https://www.linkedin.com/in/skuzan/)
 
-## Ausgewählte Projekte
+## Projekte aus der Praxis
+
+- **[RadPulse](https://skuzan.com/projekte/radpulse)** – Ein Fahrradhändler in Weiterstadt pflegt neue und gebrauchte Räder in einem Katalog und kann seine Angebote mit Kleinanzeigen synchronisieren.
+- **[FoxiTrip](https://skuzan.com/projekte/foxitrip)** – Reisende entdecken Ausflugsziele auf einer Karte, planen eigene Routen und können Reiseführer als PDF mitnehmen. Die Karte nutzt MapLibre und OpenStreetMap.
+- **[Town Talk Bakery](https://skuzan.com/projekte/town-talk-bakery)** – Für eine Bäckerei in Mississauga habe ich die Onlinebestellung mit Abholzeiten und Bestätigung per E-Mail umgesetzt. Catering-Anfragen laufen über einen eigenen Bereich.
+- **[Köylerim](https://skuzan.com/projekte/koylerim)** – Ein Verzeichnis türkischer Dörfer, das von den Beiträgen der Menschen vor Ort lebt. Sie teilen Fotos und Erinnerungen auf den Dorfseiten und veröffentlichen Angebote auf einem lokalen Marktplatz.
+
+## Öffentliche Codebeispiele
 
 | Projekt | Was der Code zeigt |
 | --- | --- |
