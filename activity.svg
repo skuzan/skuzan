@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub-Statistik vom 31.12.2026</title>
-  <desc id="desc">2923 Beiträge insgesamt. Aktuelle Serie: 36 Tage. Längste Serie: 36 Tage. In den letzten 31 Tagen: 802 Beiträge.</desc>
+  <title id="title">GitHub-Statistik vom 01.01.2027</title>
+  <desc id="desc">2966 Beiträge insgesamt. Aktuelle Serie: 37 Tage. Längste Serie: 37 Tage. In den letzten 31 Tagen: 796 Beiträge.</desc>
   <style>text{font-family:Arial,Helvetica,sans-serif}.label{font-size:16px;fill:#baD9d8}.value{font-size:34px;font-weight:bold;fill:#f1faf6}.tick{font-size:13px;fill:#b5cbc9}</style>
   <rect width="760" height="270" rx="14" fill="#132c35"/>
   <path d="M24 99h712" stroke="#37535e"/>
-  <text x="38" y="38" class="label">Beiträge insgesamt</text><text x="38" y="80" class="value">2.923</text><text x="274" y="38" class="label">Aktuelle Serie</text><text x="274" y="80" class="value">36 Tage</text><text x="510" y="38" class="label">Längste Serie</text><text x="510" y="80" class="value">36 Tage</text>
+  <text x="38" y="38" class="label">Beiträge insgesamt</text><text x="38" y="80" class="value">2.966</text><text x="274" y="38" class="label">Aktuelle Serie</text><text x="274" y="80" class="value">37 Tage</text><text x="510" y="38" class="label">Längste Serie</text><text x="510" y="80" class="value">37 Tage</text>
   <text x="38" y="127" class="label">Tägliche Beiträge · letzte 31 Tage</text>
   <path d="M54 146h660" stroke="#37535e"/><text x="44" y="150" text-anchor="end" class="tick">74</text><path d="M54 187h660" stroke="#37535e"/><text x="44" y="191" text-anchor="end" class="tick">37</text><path d="M54 228h660" stroke="#37535e"/><text x="44" y="232" text-anchor="end" class="tick">0</text>
-  <polygon points="54,228 54,173.7 76,215.8 98,201.4 120,192.5 142,182.6 164,224.7 186,219.1 208,215.8 230,216.9 252,224.7 274,187.0 296,175.9 318,204.7 340,219.1 362,213.6 384,163.7 406,214.7 428,212.5 450,216.9 472,202.5 494,194.8 516,172.6 538,223.6 560,219.1 582,210.3 604,178.1 626,154.9 648,218.0 670,146.0 692,188.1 714,195.9 714,228" fill="#62d7b1" fill-opacity=".16"/>
-  <polyline points="54,173.7 76,215.8 98,201.4 120,192.5 142,182.6 164,224.7 186,219.1 208,215.8 230,216.9 252,224.7 274,187.0 296,175.9 318,204.7 340,219.1 362,213.6 384,163.7 406,214.7 428,212.5 450,216.9 472,202.5 494,194.8 516,172.6 538,223.6 560,219.1 582,210.3 604,178.1 626,154.9 648,218.0 670,146.0 692,188.1 714,195.9" fill="none" stroke="#81e8c1" stroke-width="3" stroke-linejoin="round"/>
-  <text x="54" y="253" text-anchor="middle" class="tick">01.12.</text><text x="274" y="253" text-anchor="middle" class="tick">11.12.</text><text x="494" y="253" text-anchor="middle" class="tick">21.12.</text><text x="714" y="253" text-anchor="middle" class="tick">31.12.</text>
+  <polygon points="54,228 54,215.8 76,201.4 98,192.5 120,182.6 142,224.7 164,219.1 186,215.8 208,216.9 230,224.7 252,187.0 274,175.9 296,204.7 318,219.1 340,213.6 362,163.7 384,214.7 406,212.5 428,216.9 450,202.5 472,194.8 494,172.6 516,223.6 538,219.1 560,210.3 582,178.1 604,154.9 626,218.0 648,146.0 670,188.1 692,161.5 714,214.7 714,228" fill="#62d7b1" fill-opacity=".16"/>
+  <polyline points="54,215.8 76,201.4 98,192.5 120,182.6 142,224.7 164,219.1 186,215.8 208,216.9 230,224.7 252,187.0 274,175.9 296,204.7 318,219.1 340,213.6 362,163.7 384,214.7 406,212.5 428,216.9 450,202.5 472,194.8 494,172.6 516,223.6 538,219.1 560,210.3 582,178.1 604,154.9 626,218.0 648,146.0 670,188.1 692,161.5 714,214.7" fill="none" stroke="#81e8c1" stroke-width="3" stroke-linejoin="round"/>
+  <text x="54" y="253" text-anchor="middle" class="tick">02.12.</text><text x="274" y="253" text-anchor="middle" class="tick">12.12.</text><text x="494" y="253" text-anchor="middle" class="tick">22.12.</text><text x="714" y="253" text-anchor="middle" class="tick">01.01.</text>
 </svg>
